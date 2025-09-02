@@ -1,0 +1,6 @@
+file1 = open("dummy.txt", "a")
+file1.write("Chemistry /n")
+file1.close()
+file=open("dummy.txt", "r")
+print(file.read())
+file.close()

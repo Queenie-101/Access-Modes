@@ -1,0 +1,6 @@
+file=open("dummy.txt", "w")
+file.write("This is the new data written in the file. It is written by me, Esther!")
+file.close()
+file=open("dummy.txt", "r")
+print(file.read())
+file.close()
